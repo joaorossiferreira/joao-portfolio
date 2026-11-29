@@ -99,7 +99,7 @@
             <p class="cell-label">Objetivos</p>
             <div class="goal">
               <h4>Acadêmico</h4>
-              <p>Concluir a FATEC em 2026/2 entregando o CHATin, aprofundar IA no curso da UFMS e estudar arquitetura de software e testes automatizados.</p>
+              <p>Concluir a FATEC em 2026/2, com o CHATin já entregue, aprofundar IA no curso da UFMS e estudar arquitetura de software e testes automatizados.</p>
             </div>
             <div class="goal">
               <h4>Profissional</h4>
@@ -591,7 +591,7 @@
               <div><dt>Empresa parceira</dt><dd>GSW</dd></div>
               <div><dt>Meu papel</dt><dd>Product Owner</dd></div>
               <div><dt>Período</dt><dd>set a nov/2026</dd></div>
-              <div><dt>Situação</dt><dd>Em andamento, sprint 2 de 3 concluída</dd></div>
+              <div><dt>Situação</dt><dd>Concluído, 3 de 3 sprints</dd></div>
             </dl>
             <figure class="m-shot"><img src="assets/img/chatin.webp" alt="Identidade visual do CHATin, assistente virtual de estudos" loading="lazy" width="1600" height="533"></figure>
             <div class="m-body">
@@ -602,15 +602,18 @@
                 </section>
                 <section class="m-block">
                   <h4>Solução desenvolvida</h4>
-                  <p>Aplicação web em que o estudante conversa livremente com um coach de IA. O sistema reconhece a matéria e o tópico do ENEM, gera resumos salvos em uma biblioteca privada, cria questionários com correção automática, registra o progresso por tópico e ajusta a dificuldade. Inclui apostila guiada, trilhas de estudo, busca de fontes na web com citação e gamificação (XP, sequência de dias e ranking por apelido).</p>
+                  <p>Aplicação web em que o estudante conversa livremente com um coach de IA. O sistema reconhece a matéria e o tópico do ENEM, gera resumos salvos em uma biblioteca privada, cria questionários com correção automática e explicação dos erros, registra o progresso por tópico, ajusta a dificuldade sozinho e recomenda o próximo módulo. A tela principal é uma apostila guiada por matéria, e o estudante pode montar e votar em trilhas de estudo. A busca de fontes na web vem com citação. A gamificação inclui XP, níveis, sequência de dias, média de acerto e ranking por apelido.</p>
+                  <p>Para a GSW, o administrador cria o currículo com apoio da IA e acompanha o consumo de chamadas e tokens. O chat envia só as mensagens recentes, responde pedidos comuns sem IA e reaproveita as fontes já buscadas. Se a IA cair, apostilas, quizzes oficiais, biblioteca e progresso continuam funcionando.</p>
                 </section>
                 <section class="m-block">
                   <h4>Contribuições pessoais</h4>
                   <ul class="bullets">
                     <li>Levantei e documentei as <strong>dores do cliente</strong> (verificar, planejar e controlar os estudos) e a visão do produto a partir do desafio da GSW.</li>
                     <li>Escrevi os <strong>18 requisitos funcionais e 9 não funcionais</strong>, incluindo as restrições de custo e de resiliência da IA.</li>
-                    <li>Montei o <strong>Product Backlog com 20 user stories</strong>, com prioridade, estimativa, critérios de aceitação e divisão em 3 sprints.</li>
-                    <li>Defini o <strong>DoR e o DoD</strong> e mantenho o README e os relatórios de sprint atualizados para as revisões com o parceiro.</li>
+                    <li>Montei o <strong>Product Backlog com 20 user stories</strong>, com prioridade, estimativa, critérios de aceitação e divisão em 3 sprints. As 20 foram entregues.</li>
+                    <li>Defini o <strong>DoR e o DoD</strong> e mantive o README e os relatórios das 3 sprints atualizados para as revisões com o parceiro.</li>
+                    <li>Escrevi o <strong>Manual de Instalação e do Usuário</strong> (estudante e administrador), entrega obrigatória da Sprint 3.</li>
+                    <li>No front-end da Sprint 3: <strong>apelido padrão no ranking</strong>, contagem de resumos revisados vinda do back-end e <strong>exclusão de conta</strong> que apaga também os dados de estudo, tudo com testes em Vitest.</li>
                     <li>Configurei a estrutura inicial dos repositórios (submódulos de front e back) e ajudei em ajustes visuais na tela de progresso.</li>
                   </ul>
                 </section>
@@ -618,7 +621,7 @@
               <aside class="m-side">
                 <section class="m-block">
                   <h4>Tecnologias</h4>
-                  <ul class="tech"><li class="chip">Next.js</li><li class="chip">TypeScript</li><li class="chip">Tailwind CSS</li><li class="chip">Python</li><li class="chip">FastAPI</li><li class="chip">PostgreSQL</li><li class="chip">Google Gemini</li><li class="chip">Vercel</li><li class="chip">Figma</li><li class="chip">Jira</li></ul>
+                  <ul class="tech"><li class="chip">Next.js</li><li class="chip">TypeScript</li><li class="chip">Tailwind CSS</li><li class="chip">Python</li><li class="chip">FastAPI</li><li class="chip">PostgreSQL</li><li class="chip">Alembic</li><li class="chip">Google Gemini</li><li class="chip">Google ADK</li><li class="chip">Node.js e Prisma</li><li class="chip">Vitest</li><li class="chip">Vercel</li><li class="chip">Render</li><li class="chip">Figma</li><li class="chip">Jira</li></ul>
                 </section>
                 <section class="m-block">
                   <h4>Hard skills</h4>
@@ -630,15 +633,17 @@
                   <ul class="bullets">
                     <li>Engenharia de requisitos e user stories com critérios de aceitação verificáveis.</li>
                     <li>Priorização e estimativa de backlog em pontos e planejamento de sprints.</li>
-                    <li>Noções de arquitetura de aplicações com LLM: classificação de tópicos e controle de tokens.</li>
+                    <li>Noções de arquitetura de aplicações com LLM: classificação de tópicos, controle e redução de tokens.</li>
+                    <li>Documentação técnica: manual de instalação e manual do usuário.</li>
+                    <li>Testes de hooks e funções com Vitest e Testing Library.</li>
                   </ul>
                 </section>
                 <section class="m-block">
                   <h4>Soft skills</h4>
                   <dl class="soft">
-                    <dt>Comunicação com o cliente</dt><dd>Sou o ponto de contato da equipe com a GSW: traduzo o desafio do parceiro em requisitos e levo as dúvidas da equipe de volta ao cliente.</dd>
-                    <dt>Tomada de decisão</dt><dd>Priorizo o que entra em cada sprint, negociando escopo com a equipe para entregar valor sem sobrecarregar ninguém.</dd>
-                    <dt>Organização</dt><dd>Manter backlog, DoR, DoD e relatórios coerentes entre si exige disciplina e revisão constante.</dd>
+                    <dt>Comunicação com o cliente</dt><dd>Fui o ponto de contato da equipe com a GSW: traduzi o desafio do parceiro em requisitos e levei as dúvidas da equipe de volta ao cliente.</dd>
+                    <dt>Tomada de decisão</dt><dd>Priorizei o que entrava em cada sprint, negociando escopo com a equipe para entregar valor sem sobrecarregar ninguém.</dd>
+                    <dt>Organização</dt><dd>Manter backlog, DoR, DoD, relatórios e manual coerentes entre si até a entrega final exigiu disciplina e revisão constante.</dd>
                   </dl>
                 </section>
               </aside>
@@ -683,14 +688,14 @@
                 </ul>
               </div>
             </div>
-            <p class="job-note">Ouvir quem vai usar antes de propor uma solução é a mesma postura que levo para o papel de Product Owner no CHATin.</p>
+            <p class="job-note">Ouvir quem vai usar antes de propor uma solução é a mesma postura que levei para o papel de Product Owner no CHATin.</p>
           </div>
         </article>
 
         <h3 class="sub-title rv" id="projetos-pessoais">Pessoais</h3>
         <div class="side">
           <article class="cell s-minun rv">
-            <div class="s-logo"><img src="assets/img/minun.webp" alt="Logotipo da EVR Systems, equipe por trás do Minun" loading="lazy" width="1000" height="1000"></div>
+            <div class="s-logo"><img src="assets/img/minun.svg" alt="Logotipo da Minun" loading="lazy" width="990" height="820"></div>
             <div class="s-text">
               <p class="work-meta"><span>2026</span><span class="status"><i aria-hidden="true"></i>Em produção</span></p>
               <h3>Minun</h3>
@@ -769,7 +774,7 @@
               <li>
                 <p class="when">2024 a 2026, a cada sprint</p>
                 <p class="what">Sprint reviews para os parceiros</p>
-                <p class="muted">Apresentação dos incrementos aos clientes dos seis projetos integradores, entre eles Necto Systems, Tecsus, Xertica e GSW. No CHATin, conduzo a apresentação como Product Owner.</p>
+                <p class="muted">Apresentação dos incrementos aos clientes dos seis projetos integradores, entre eles Necto Systems, Tecsus, Xertica e GSW. No CHATin, conduzi a apresentação como Product Owner.</p>
               </li>
               <li>
                 <p class="when">Todo semestre</p>

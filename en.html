@@ -99,7 +99,7 @@
             <p class="cell-label">Goals</p>
             <div class="goal">
               <h4>Academic</h4>
-              <p>Graduate from FATEC in 2026/2 by delivering CHATin, go deeper into AI in the UFMS program and study software architecture and automated testing.</p>
+              <p>Graduate from FATEC in 2026/2, with CHATin already delivered, go deeper into AI in the UFMS program and study software architecture and automated testing.</p>
             </div>
             <div class="goal">
               <h4>Professional</h4>
@@ -591,7 +591,7 @@
               <div><dt>Partner company</dt><dd>GSW</dd></div>
               <div><dt>My role</dt><dd>Product Owner</dd></div>
               <div><dt>Period</dt><dd>Sep to Nov 2026</dd></div>
-              <div><dt>Status</dt><dd>In progress, sprint 2 of 3 done</dd></div>
+              <div><dt>Status</dt><dd>Completed, 3 of 3 sprints</dd></div>
             </dl>
             <figure class="m-shot"><img src="assets/img/chatin.webp" alt="CHATin visual identity, a virtual study assistant" loading="lazy" width="1600" height="533"></figure>
             <div class="m-body">
@@ -602,15 +602,18 @@
                 </section>
                 <section class="m-block">
                   <h4>Solution</h4>
-                  <p>A web app where the student talks freely with an AI coach. The system detects the ENEM subject and topic, generates summaries saved to a private library, creates auto-graded quizzes, tracks progress per topic and adjusts difficulty. It also has a guided textbook, study paths, web source search with citations and gamification (XP, day streaks and a leaderboard by nickname).</p>
+                  <p>A web app where the student talks freely with an AI coach. The system detects the ENEM subject and topic, generates summaries saved to a private library, creates auto-graded quizzes with explanations of each mistake, tracks progress per topic, adjusts difficulty on its own and recommends the next module. The main screen is a guided textbook per subject, and students can build and vote on study paths. Web source search comes with citations. Gamification includes XP, levels, day streaks, average score and a leaderboard by nickname.</p>
+                  <p>For GSW, the admin builds the curriculum with AI support and tracks call and token usage. The chat sends only recent messages, answers common requests without AI and reuses sources already fetched. If the AI goes down, textbooks, official quizzes, the library and progress keep working.</p>
                 </section>
                 <section class="m-block">
                   <h4>My contributions</h4>
                   <ul class="bullets">
                     <li>Gathered and documented the <strong>client's pain points</strong> (checking, planning and controlling study) and the product vision from GSW's challenge.</li>
                     <li>Wrote the <strong>18 functional and 9 non-functional requirements</strong>, including the AI cost and resilience constraints.</li>
-                    <li>Built the <strong>Product Backlog with 20 user stories</strong>, with priority, estimates, acceptance criteria and a split into 3 sprints.</li>
-                    <li>Defined the <strong>DoR and DoD</strong> and keep the README and sprint reports up to date for the partner reviews.</li>
+                    <li>Built the <strong>Product Backlog with 20 user stories</strong>, with priority, estimates, acceptance criteria and a split into 3 sprints. All 20 were delivered.</li>
+                    <li>Defined the <strong>DoR and DoD</strong> and kept the README and the reports of all 3 sprints up to date for the partner reviews.</li>
+                    <li>Wrote the <strong>Installation and User Manual</strong> (student and admin), a required Sprint 3 deliverable.</li>
+                    <li>On the Sprint 3 front-end: <strong>default nickname on the leaderboard</strong>, reviewed-summary count from the back-end and <strong>account deletion</strong> that also erases study data, all covered by Vitest tests.</li>
                     <li>Set up the initial repository structure (front and back submodules) and helped with visual fixes on the progress screen.</li>
                   </ul>
                 </section>
@@ -618,7 +621,7 @@
               <aside class="m-side">
                 <section class="m-block">
                   <h4>Technologies</h4>
-                  <ul class="tech"><li class="chip">Next.js</li><li class="chip">TypeScript</li><li class="chip">Tailwind CSS</li><li class="chip">Python</li><li class="chip">FastAPI</li><li class="chip">PostgreSQL</li><li class="chip">Google Gemini</li><li class="chip">Vercel</li><li class="chip">Figma</li><li class="chip">Jira</li></ul>
+                  <ul class="tech"><li class="chip">Next.js</li><li class="chip">TypeScript</li><li class="chip">Tailwind CSS</li><li class="chip">Python</li><li class="chip">FastAPI</li><li class="chip">PostgreSQL</li><li class="chip">Alembic</li><li class="chip">Google Gemini</li><li class="chip">Google ADK</li><li class="chip">Node.js and Prisma</li><li class="chip">Vitest</li><li class="chip">Vercel</li><li class="chip">Render</li><li class="chip">Figma</li><li class="chip">Jira</li></ul>
                 </section>
                 <section class="m-block">
                   <h4>Hard skills</h4>
@@ -630,15 +633,17 @@
                   <ul class="bullets">
                     <li>Requirements engineering and user stories with testable acceptance criteria.</li>
                     <li>Backlog prioritization, story point estimation and sprint planning.</li>
-                    <li>Basics of LLM app architecture: topic classification and token control.</li>
+                    <li>Basics of LLM app architecture: topic classification, token control and token reduction.</li>
+                    <li>Technical writing: installation manual and user manual.</li>
+                    <li>Testing hooks and functions with Vitest and Testing Library.</li>
                   </ul>
                 </section>
                 <section class="m-block">
                   <h4>Soft skills</h4>
                   <dl class="soft">
-                    <dt>Client communication</dt><dd>I am the team's contact with GSW: I turn the partner's challenge into requirements and take the team's questions back to the client.</dd>
-                    <dt>Decision making</dt><dd>I prioritize what goes into each sprint, negotiating scope to deliver value without overloading anyone.</dd>
-                    <dt>Organization</dt><dd>Keeping backlog, DoR, DoD and reports consistent takes discipline and constant review.</dd>
+                    <dt>Client communication</dt><dd>I was the team's contact with GSW: I turned the partner's challenge into requirements and took the team's questions back to the client.</dd>
+                    <dt>Decision making</dt><dd>I prioritized what went into each sprint, negotiating scope to deliver value without overloading anyone.</dd>
+                    <dt>Organization</dt><dd>Keeping backlog, DoR, DoD, reports and the manual consistent through the final delivery took discipline and constant review.</dd>
                   </dl>
                 </section>
               </aside>
@@ -683,14 +688,14 @@
                 </ul>
               </div>
             </div>
-            <p class="job-note">Listening to the people who will use something before proposing a solution is the same stance I bring to the Product Owner role in CHATin.</p>
+            <p class="job-note">Listening to the people who will use something before proposing a solution is the same stance I brought to the Product Owner role in CHATin.</p>
           </div>
         </article>
 
         <h3 class="sub-title rv" id="projetos-pessoais">Personal</h3>
         <div class="side">
           <article class="cell s-minun rv">
-            <div class="s-logo"><img src="assets/img/minun.webp" alt="EVR Systems logo, the team behind Minun" loading="lazy" width="1000" height="1000"></div>
+            <div class="s-logo"><img src="assets/img/minun.svg" alt="Minun logo" loading="lazy" width="990" height="820"></div>
             <div class="s-text">
               <p class="work-meta"><span>2026</span><span class="status"><i aria-hidden="true"></i>Live</span></p>
               <h3>Minun</h3>
@@ -769,7 +774,7 @@
               <li>
                 <p class="when">2024 to 2026, every sprint</p>
                 <p class="what">Sprint reviews for the partners</p>
-                <p class="muted">Presenting each increment to the clients of the six integrated projects, including Necto Systems, Tecsus, Xertica and GSW. In CHATin, I lead the presentation as Product Owner.</p>
+                <p class="muted">Presenting each increment to the clients of the six integrated projects, including Necto Systems, Tecsus, Xertica and GSW. In CHATin, I led the presentation as Product Owner.</p>
               </li>
               <li>
                 <p class="when">Every semester</p>
