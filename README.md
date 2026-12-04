@@ -1,41 +1,42 @@
-# Portfólio Acadêmico — João Vitor Rossi Ferreira
+# João Vitor Rossi Ferreira — Portfólio
 
-Portfólio acadêmico digital do curso de **Desenvolvimento de Software Multiplataforma (DSM)** — FATEC Prof. Jessen Vidal, São José dos Campos (2026/2).
+Desenvolvedor full stack com foco em front-end e mobile. Aqui estão meus projetos, as tecnologias com que trabalho e minha trajetória como desenvolvedor.
 
-**Acesse:** https://fatec-sjc-dsm-portfolio.github.io/ra1461392411042/ · versão em inglês: [en.html](https://fatec-sjc-dsm-portfolio.github.io/ra1461392411042/en.html)
+**Acesse:** https://joaorossiferreira.github.io/portfolio/ · [English version](https://joaorossiferreira.github.io/portfolio/en.html)
 
-## Conteúdo
+## Sobre
 
-| Requisito do roteiro | Seção do site |
-|---|---|
-| 2.1 Apresentação pessoal (foto, nome, formação, objetivos, áreas de interesse) | `#apresentacao` |
-| Observação 2: competências técnicas na escala de 1 (ouvi falar) a 5 (fluente) | `#stack` e hard skills de cada API |
-| 2.2.1 Projetos Acadêmicos (API) — parceiro, problema, tecnologias, solução, repositório (cópia pessoal), contribuições, hard e soft skills | `#projetos-api` (linha do tempo fixa e os 6 projetos completos na página; link direto: `#api-1` a `#api-6`) |
-| 2.2.2 Projetos Profissionais e 2.2.3 Projetos Pessoais | `#outros-projetos` |
-| 3. Informações Curriculares (formação, idiomas, certificações e cursos, eventos e apresentações, trabalhos acadêmicos) | `#curriculo` |
-| 4. Contato (LinkedIn, GitHub, e-mail) | `#contato` |
+Estudante de **Desenvolvimento de Software Multiplataforma** na FATEC Prof. Jessen Vidal (São José dos Campos), com conclusão prevista para dezembro de 2026. Ao longo do curso, participei de seis projetos com parceiros reais em diferentes papéis: desenvolvimento front-end e mobile, Scrum Master e Product Owner.
 
-### Projetos integradores (API)
+No site você encontra:
 
-| Semestre | Projeto | Parceiro | Papel | Repositório (cópia pessoal) |
-|---|---|---|---|---|
-| 1º · 2024/1 | Smart Farming | Equipe Inove (Manufatura Avançada) | Dev Team | [Projeto-Smart-Farming](https://github.com/joaorossiferreira/Projeto-Smart-Farming) |
-| 2º · 2024/2 | ProStock | Prof. Claudio Lima | Scrum Master | [API_2Semestre](https://github.com/joaorossiferreira/API_2Semestre) |
-| 3º · 2025/1 | NectoPoint | Necto Systems | Dev Team (front-end) | [nectopoint](https://github.com/joaorossiferreira/nectopoint) |
-| 4º · 2025/2 | SkyTrack | Tecsus | Dev Team (front-end) | [skytrack](https://github.com/joaorossiferreira/skytrack) |
-| 5º · 2026/1 | Themis | Xertica | Dev Team (mobile) | [themis](https://github.com/joaorossiferreira/themis) |
-| 6º · 2026/2 | CHATin | GSW | Product Owner | [chatin](https://github.com/joaorossiferreira/chatin) |
+- **Apresentação** — quem sou, formação e áreas de interesse
+- **Stack** — tecnologias e meu nível em cada uma
+- **Projetos** — problema, solução, tecnologias e minhas contribuições em cada um
+- **Currículo** — formação, idiomas, certificações e eventos
+- **Contato** — LinkedIn, GitHub e e-mail
 
-## Tecnologia
+## Projetos em destaque
 
-Site estático em HTML, CSS e JavaScript puros, sem dependências de build, publicado no GitHub Pages.
+| Projeto | Parceiro | Meu papel | Repositório |
+|---|---|---|---|
+| CHATin | GSW | Product Owner | [chatin](https://github.com/joaorossiferreira/chatin) |
+| Themis | Xertica | Desenvolvedor mobile | [themis](https://github.com/joaorossiferreira/themis) |
+| SkyTrack | Tecsus | Desenvolvedor front-end | [skytrack](https://github.com/joaorossiferreira/skytrack) |
+| NectoPoint | Necto Systems | Desenvolvedor front-end | [nectopoint](https://github.com/joaorossiferreira/nectopoint) |
+| ProStock | Prof. Claudio Lima | Scrum Master | [API_2Semestre](https://github.com/joaorossiferreira/API_2Semestre) |
+| Smart Farming | Equipe Inove (Manufatura Avançada) | Desenvolvedor | [Projeto-Smart-Farming](https://github.com/joaorossiferreira/Projeto-Smart-Farming) |
 
-- Layout responsivo (mobile, tablet e desktop) e tema escuro/claro com troca manual.
-- Interações em JavaScript puro: fundo de pontos que reage ao cursor (canvas), faixas de tecnologias que acompanham a velocidade da rolagem, abas de competências com medidores animados, linha do tempo que acompanha a leitura dos projetos, botões magnéticos e entrada de títulos por máscara. Tudo respeita `prefers-reduced-motion`.
-- Versão em português (`index.html`) e em inglês (`en.html`).
-- HTML semântico e acessível: navegação por teclado, link "pular para o conteúdo", textos alternativos e contraste adequado.
-- Prints reais de cada projeto, com links para os vídeos de demonstração dos MVPs.
-- Folha de estilos de impressão.
+## Sobre o site
+
+Site estático em HTML, CSS e JavaScript puros, sem dependências nem etapa de build, publicado no GitHub Pages.
+
+- Layout responsivo (mobile, tablet e desktop) com tema claro/escuro
+- Animações em JavaScript puro: fundo de pontos que reage ao cursor (canvas), faixas de tecnologias que acompanham a rolagem, medidores de competências animados, linha do tempo dos projetos, botões magnéticos e títulos com entrada por máscara. Tudo respeita `prefers-reduced-motion`
+- Versões em português (`index.html`) e inglês (`en.html`)
+- Acessível: navegação por teclado, link "pular para o conteúdo", textos alternativos e bom contraste
+- Prints e vídeos de demonstração de cada projeto
+- Estilos próprios para impressão
 
 ```
 index.html
@@ -43,6 +44,10 @@ en.html
 assets/
   css/style.css
   js/main.js
-  img/      imagens (foto.jpg, banners, favicon)
+  img/      foto, banners e favicon
   media/    GIFs e vídeos de demonstração
 ```
+
+## Contato
+
+Os links de contato estão na [seção de contato do site](https://joaorossiferreira.github.io/portfolio/#contato).
