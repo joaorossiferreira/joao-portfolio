@@ -2,7 +2,7 @@
 
 Desenvolvedor full stack com foco em front-end e mobile. Aqui estão meus projetos, as tecnologias com que trabalho e minha trajetória como desenvolvedor.
 
-**Acesse:** https://joaorossiferreira.github.io/portfolio/ · [English version](https://joaorossiferreira.github.io/portfolio/en.html)
+**Acesse:** https://joaorossiferreira.github.io/joao-portfolio/ · [English version](https://joaorossiferreira.github.io/joao-portfolio/en.html)
 
 ## Sobre
 
@@ -50,4 +50,4 @@ assets/
 
 ## Contato
 
-Os links de contato estão na [seção de contato do site](https://joaorossiferreira.github.io/portfolio/#contato).
+Os links de contato estão na [seção de contato do site](https://joaorossiferreira.github.io/joao-portfolio/#contato).
